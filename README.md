@@ -20,7 +20,7 @@ Open to full-time roles and freelance work: the fastest way to reach me is the c
 | [Animals Studio](https://github.com/IvanKuper/animals-studio) | Animal profiles with accounts, JWT login and image upload (React, Redux Toolkit, Express, MongoDB) | – |
 | [TV Show Search](https://github.com/IvanKuper/imdb-by-ivan-kuper) | Live TV show search on the TVmaze API | [try](https://imdb-by-ivan-kuper.netlify.app) · [case study](https://ivankuper.github.io/cases/imdb.html) |
 | [Black-Jack](https://github.com/IvanKuper/Black-Jack) · [Snake](https://github.com/IvanKuper/snake-by-ivan-kuper) · [Tic Tac Toe](https://github.com/IvanKuper/tictactoe-by-ivan-kuper) | Browser games in plain JavaScript, playable on phones and with a keyboard | [blackjack](https://blackjack-by-ivan-kuper.netlify.app) · [snake](https://snake-by-ivan-kuper.netlify.app) · [tic tac toe](https://tictactoe-by-ivan-kuper.netlify.app) |
-| [Mardi Gras](https://github.com/IvanKuper/mardi-gras-by-ivan-kuper) | Six-page event site about Mardi Gras in New Orleans, with a working contact form | [visit](https://mardi-gras-by-ivan-kuper.netlify.app) |
+| [Mardi Gras](https://github.com/IvanKuper/mardi-gras-by-ivan-kuper) | Five-page event site about Mardi Gras in New Orleans, with a working contact form | [visit](https://mardi-gras-by-ivan-kuper.netlify.app) |
 | [Portfolio](https://github.com/IvanKuper/IvanKuper.github.io) · [3D portfolio](https://github.com/IvanKuper/portfolio-3d) | This portfolio as a 3D snowboard run, and an earlier ring of project cards (three.js, no build step) | [ride](https://ivankuper.github.io/) · [ring](https://ivankuper.github.io/portfolio-3d/) |
 
 The Render demos sleep when idle, so the first load can take up to a minute.
